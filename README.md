@@ -32,6 +32,12 @@ A desktop app for inspecting, querying, and visualizing vector databases. Suppor
   </a>
 </p>
 
+## Stack
+
+<p align="center">
+  <img alt="Anthony's technology stack by category: languages and runtimes, testing and quality, AI tooling, data and vector databases, and platform" src="https://raw.githubusercontent.com/anthonypdawson/anthonypdawson/main/img/stack.svg"/>
+</p>
+
 ## What I work on
 
 - Test automation and quality engineering for AI systems

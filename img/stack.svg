@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="270" viewBox="0 0 840 270" role="img" aria-label="Technology stack by category">
+  <style>
+    .cat { font: 600 15px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #0969da; }
+    .item { font: 400 14.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #57606a; }
+    .sep { stroke: #d0d7de; stroke-width: 1; opacity: 0.6; }
+  </style>
+
+  <text class="cat" x="10" y="28">Languages &amp; Runtimes</text>
+  <text class="item" x="250" y="28">TypeScript &#183; Node.js &#183; Python &#183; Groovy</text>
+  <line class="sep" x1="10" y1="48" x2="830" y2="48"/>
+
+  <text class="cat" x="10" y="80">Testing &amp; Quality</text>
+  <text class="item" x="250" y="80">Test Automation Architecture &#183; WebdriverIO</text>
+  <text class="item" x="250" y="102">CI/CD &#183; GitHub Actions</text>
+  <line class="sep" x1="10" y1="122" x2="830" y2="122"/>
+
+  <text class="cat" x="10" y="154">AI Tooling</text>
+  <text class="item" x="250" y="154">Claude Code &#183; MCP Servers &#183; Agentic Workflows &#183; Cursor &#183; Codex</text>
+  <line class="sep" x1="10" y1="174" x2="830" y2="174"/>
+
+  <text class="cat" x="10" y="206">Data &amp; Vector</text>
+  <text class="item" x="250" y="206">LanceDB &#183; Chroma &#183; Qdrant &#183; Pinecone &#183; pgvector &#183; Weaviate &#183; Milvus</text>
+  <line class="sep" x1="10" y1="226" x2="830" y2="226"/>
+
+  <text class="cat" x="10" y="258">Platform</text>
+  <text class="item" x="250" y="258">Docker &#183; Linux</text>
+</svg>
