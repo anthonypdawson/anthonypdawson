@@ -15,7 +15,7 @@
   <line class="sep" x1="10" y1="122" x2="830" y2="122"/>
 
   <text class="cat" x="10" y="154">AI Tooling</text>
-  <text class="item" x="250" y="154">Claude Code &#183; MCP Servers &#183; Agentic Workflows &#183; Cursor &#183; Codex</text>
+  <text class="item" x="250" y="154">Claude Code &#183; MCP Servers &#183; Agentic Workflows &#183; Cursor</text>
   <line class="sep" x1="10" y1="174" x2="830" y2="174"/>
 
   <text class="cat" x="10" y="206">Data &amp; Vector</text>
