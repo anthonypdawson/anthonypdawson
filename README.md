@@ -15,6 +15,13 @@ A desktop app for inspecting, querying, and visualizing vector databases. Suppor
 
 - Repo: [anthonypdawson/vector-inspector](https://github.com/anthonypdawson/vector-inspector)
 
+## Muse Desk Companion
+
+A desk companion with a face: a tablet, phone, or any browser becomes a presence on your desk that you can talk to, driven by Muse through the Muse gadget bridge. The character, the voice, and the conversation all come from your own Muse; the repo ships the stage they perform on.
+
+- Repo: [anthonypdawson/muse-desk-companion](https://github.com/anthonypdawson/muse-desk-companion)
+- Site: [desk-companion.divinedevops.com](https://desk-companion.divinedevops.com)
+
 ## GitHub stats
 
 <p align="center">
@@ -44,7 +51,6 @@ A desktop app for inspecting, querying, and visualizing vector databases. Suppor
 - Developer tooling for AI-assisted development
 - Vector databases and embedding workflows
 - Context management for coding agents
-- [Muse Desk Companion](https://desk-companion.divinedevops.com): a desk companion with a face on a tablet, phone, or any browser, driven by Muse through the Muse gadget bridge. Open source.
 
 ## Connect
 
