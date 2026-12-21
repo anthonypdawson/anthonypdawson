@@ -44,6 +44,7 @@ A desktop app for inspecting, querying, and visualizing vector databases. Suppor
 - Developer tooling for AI-assisted development
 - Vector databases and embedding workflows
 - Context management for coding agents
+- [Muse Desk Companion](https://desk-companion.divinedevops.com): a desk companion with a face on a tablet, phone, or any browser, driven by Muse through the Muse gadget bridge. Open source.
 
 ## Connect
 
